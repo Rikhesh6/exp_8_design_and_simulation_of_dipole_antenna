@@ -126,7 +126,7 @@ Return loss = -20dB
 
 VSWR = 1.22
 
-Gain = 2.15DBI
+Gain = 2.15dBi
 
 ## Conclusion
 
