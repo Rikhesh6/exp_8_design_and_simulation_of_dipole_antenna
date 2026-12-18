@@ -91,19 +91,24 @@ The antenna is usually fed at the centre gap using a **lumped port** or a **wave
 
 ## Observations
 
-*(Include your own table / plots relevant to the experiment.)*
+<img width="1620" height="873" alt="image" src="https://github.com/user-attachments/assets/1a06c544-33ba-458b-9338-22db2a373dcf" />
+<img width="1622" height="872" alt="image" src="https://github.com/user-attachments/assets/1fdac5cb-bcfe-4567-861f-36e3da8bcdf0" />
+
 
 
 ### Graphs
 
 * S11 vs frequency
-*(Include your own graph)*
+<img width="1622" height="873" alt="image" src="https://github.com/user-attachments/assets/3a7d8b47-0ab9-4a3b-a330-92bb3650a06e" />
+
 
 * VSWR vs frequency
-*(Include your own graph)*
+<img width="1620" height="875" alt="image" src="https://github.com/user-attachments/assets/c69a7139-104a-44d4-86ec-1e71a61c16de" />
+
 
 * 2-D E-plane and H-plane radiation patterns
-*(Include your own graph)*
+  <img width="1623" height="666" alt="image" src="https://github.com/user-attachments/assets/fd4cdaf2-44cd-484f-ad3c-d9cc798b52d1" />
+
 ---
 
 ## Precautions
@@ -115,13 +120,13 @@ The antenna is usually fed at the centre gap using a **lumped port** or a **wave
 
 ## Result
  
-Resonant Frequency = GHz  
+Resonant Frequency =2.4GHz  
 
-Return loss = dB
+Return loss = -20dB
 
-VSWR = 
+VSWR = 1.22
 
-Gain = 
+Gain = 2.15DBI
 
 ## Conclusion
 
